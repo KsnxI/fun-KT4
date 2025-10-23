@@ -1,0 +1,36 @@
+header{
+    display: flex;
+}
+.h1h{   
+    justify-self: center;
+}
+
+main{
+    background-color: rgb(141, 204, 255);
+
+
+}
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.blok{
+    width: 300px;
+    height: 330px;
+    background-color: aliceblue;
+    border: 4px, solid, rgb(25, 151, 254);
+    border-top-left-radius: 10%;
+    border-bottom-right-radius: 10%;
+    text-align: center;
+    font-size: 23px;    
+}
+
+footer{
+    background-color: aliceblue;
+    justify-self: center;
+}
